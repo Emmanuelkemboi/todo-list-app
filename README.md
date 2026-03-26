@@ -1,50 +1,94 @@
-# Welcome to your Expo app 👋
+# Expo App Project
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+This project was created using Expo as a starting point for building a mobile application. It is set up to run on Android, iOS, and web using a single codebase.
 
-## Get started
+---
 
-1. Install dependencies
+## Getting Started
 
-   ```bash
-   npm install
-   ```
+To run the project locally:
 
-2. Start the app
+1. Install the required dependencies:
 
-   ```bash
-   npx expo start
-   ```
+```bash
+npm install
+```
 
-In the output, you'll find options to open the app in a
+2. Start the development server:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+```bash
+npx expo start
+```
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Once the server starts, you will see options to run the app on different platforms.
 
-## Get a fresh project
+---
 
-When you're ready, run:
+## Running the App
+
+You can test the app in different ways:
+
+* On a physical device using Expo Go
+* On an Android emulator (via Android Studio)
+* On an iOS simulator (Mac only)
+* In a development build if configured
+
+The easiest way to get started is using Expo Go on your phone.
+
+---
+
+## Project Structure
+
+The main code is located inside the `app` folder.
+
+This project uses file-based routing, meaning:
+
+* Each file inside the `app` directory represents a screen
+* Navigation is handled automatically based on file structure
+
+---
+
+## Development
+
+To start building your app:
+
+* Open the project in VS Code
+* Edit files inside the `app` directory
+* Save changes and view updates instantly on your device
+
+---
+
+## Resetting the Project
+
+If you want to start fresh:
 
 ```bash
 npm run reset-project
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+This will:
 
-## Learn more
+* Move the current code to `app-example`
+* Create a new blank `app` folder
 
-To learn more about developing your project with Expo, look at the following resources:
+---
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Notes
 
-## Join the community
+* This project is mainly for learning and experimentation
+* Expo simplifies a lot of setup compared to traditional React Native
+* You do not need to configure everything manually to get started
 
-Join our community of developers creating universal apps.
+---
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+## Resources
+
+* Expo Documentation: https://docs.expo.dev
+* Expo Tutorial: https://docs.expo.dev/tutorial/introduction/
+
+---
+
+## Final Thoughts
+
+This setup provides a good foundation for building mobile apps quickly.
+From here, features and components can be added depending on the project requirements.
